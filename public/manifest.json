@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1754786,
-    "sha256": "2268abed47507198daaf16abc64753ee8902722775cfdf5fed677168ef7ee2eb"
+    "bytes": 1755068,
+    "sha256": "6166586e13facebda40486d43c1bc43ccce8b37efed25dd7f58c240e39516c45"
   },
   "days": [
     {
@@ -924,6 +924,23 @@
         "obs-microphone.png": {
           "bytes": 76674,
           "sha256": "8527b9a89ad27cb4013886e483b8209b56682e3879a4f375a913c891bacf99dd"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "files": {
+        "brave-warning.png": {
+          "bytes": 18439,
+          "sha256": "01fff4c2e096c9be9169463b35a0560b3dac9ddc634ba2149ec600538e690d07"
+        },
+        "index.html": {
+          "bytes": 6091,
+          "sha256": "dc47a48b330c18c55be32d016629243ab014965cf12c740da8954278632c9e6d"
+        },
+        "link-card.png": {
+          "bytes": 13527,
+          "sha256": "cadcd2f3dd091a37334c8c488b0a4cb67d807e8ed25c866f28c34599cc915093"
         }
       }
     }

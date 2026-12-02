@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1755068,
-    "sha256": "6166586e13facebda40486d43c1bc43ccce8b37efed25dd7f58c240e39516c45"
+    "bytes": 1755340,
+    "sha256": "07c93f25d4a5633660926645284c61ce250af305f671e91d4180a4a1f8119282"
   },
   "days": [
     {
@@ -941,6 +941,27 @@
         "link-card.png": {
           "bytes": 13527,
           "sha256": "cadcd2f3dd091a37334c8c488b0a4cb67d807e8ed25c866f28c34599cc915093"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "files": {
+        "empty-results.png": {
+          "bytes": 22816,
+          "sha256": "e21560b746e5848d3fecd9c0df274e5ef6597fd6630117fe75b06b8c0449f795"
+        },
+        "export-controls.png": {
+          "bytes": 11476,
+          "sha256": "70b3799307502a31ee3bd88eb936a233c49c5310bc8f20474e416a9bce9cf422"
+        },
+        "index.html": {
+          "bytes": 9554,
+          "sha256": "6bbd0e359e1a3c43a131b06b4fb8b2664da99fdee7c0112292ba2517a73300cc"
+        },
+        "thunderbird-row.png": {
+          "bytes": 6708,
+          "sha256": "324d10a0ddcf0b1f208be4845ecf4a5a783d8ed8dfde3eab806e42f458011ab6"
         }
       }
     }

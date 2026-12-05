@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1756149,
-    "sha256": "5179e581f2b90f81bdbae73c0b5feba4ce5eb22013c0b48204ba0c30f949f699"
+    "bytes": 1756426,
+    "sha256": "0397ee01cf275812e5502bc420ce7db2d830d4928a8f0a91050e4a7ec5a270f4"
   },
   "days": [
     {
@@ -1065,6 +1065,39 @@
         "locked.png": {
           "bytes": 96423,
           "sha256": "61c49cbcfc1c806c42468d4164e9b56577717e08569ef79dc43844273544bd08"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "files": {
+        "gpx-closed.png": {
+          "bytes": 8693,
+          "sha256": "ad74f79e7401f6134dea7228733aa34da8e7c69a84077ed3e41bc576be2efa4e"
+        },
+        "gpx-menu.png": {
+          "bytes": 15193,
+          "sha256": "abe5d66ad1facd7790e67b06ecbf413318e7480eaa46639f50a106290e5e5d14"
+        },
+        "index.html": {
+          "bytes": 12080,
+          "sha256": "dd53921b1158127fd2faabcc39260528950fb63c95fe3d1bf41f750628f5df83"
+        },
+        "oncursor.png": {
+          "bytes": 37359,
+          "sha256": "a55f87cc79d5052b2c3cd581c3eb52c3bc6db5e58198b55b6e6f782772b7d5b2"
+        },
+        "save-report.png": {
+          "bytes": 257203,
+          "sha256": "6ba7f3611729a9a145e293ad0ec2447a2ae40e337e78abf3154d86ab4c43a27f"
+        },
+        "save-status.png": {
+          "bytes": 275760,
+          "sha256": "cd3dcf1de2697e31bc96f97dc67e2ca96bb040d3c2f1606a7c70d6c7913bdfad"
+        },
+        "support.png": {
+          "bytes": 201334,
+          "sha256": "3461ad82916d3a8d71a03e96da941a5b5432a78b146a79ed4265c0d2cbc64baf"
         }
       }
     }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1756426,
-    "sha256": "0397ee01cf275812e5502bc420ce7db2d830d4928a8f0a91050e4a7ec5a270f4"
+    "bytes": 1756688,
+    "sha256": "f2165b4382e8508dda8eeeff69f0546acc94e6016165b1bfa66cfb6f15529c55"
   },
   "days": [
     {
@@ -1098,6 +1098,19 @@
         "support.png": {
           "bytes": 201334,
           "sha256": "3461ad82916d3a8d71a03e96da941a5b5432a78b146a79ed4265c0d2cbc64baf"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "files": {
+        "index.html": {
+          "bytes": 5827,
+          "sha256": "dbac56a1f033c6d0a37ebf47b24e6e68539848aa1d04fb2b9f34294a31586de8"
+        },
+        "onlyoffice.png": {
+          "bytes": 128523,
+          "sha256": "23d1804ba8365b061fe47758d771151ea1e2412be194a01c585cb4d3c19fd195"
         }
       }
     }

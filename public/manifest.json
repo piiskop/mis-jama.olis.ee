@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1756688,
-    "sha256": "f2165b4382e8508dda8eeeff69f0546acc94e6016165b1bfa66cfb6f15529c55"
+    "bytes": 1756941,
+    "sha256": "07dc052e7aa153f6f55a74bba743f02508343d4d1d93ea2b5e6ca8e68ef15d7b"
   },
   "days": [
     {
@@ -1111,6 +1111,27 @@
         "onlyoffice.png": {
           "bytes": 128523,
           "sha256": "23d1804ba8365b061fe47758d771151ea1e2412be194a01c585cb4d3c19fd195"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "files": {
+        "duoplay.png": {
+          "bytes": 40092,
+          "sha256": "6a2e8309a44c5b41e57801951c080e8181d3bb9140fa1114e290cf7123b82d30"
+        },
+        "heli.png": {
+          "bytes": 191697,
+          "sha256": "26686049f3dc72ac6876f56de26007f6b4831d81e9ff3ab15d769b1b2d4b375d"
+        },
+        "index.html": {
+          "bytes": 7663,
+          "sha256": "ad6968f3eef715bfe6254306340993b1e0b3674b514e7035a23e43ac05fd6efb"
+        },
+        "kalender.png": {
+          "bytes": 39653,
+          "sha256": "1a11a808608aa0a0569d1b35aa776df6c41eda4b7e7162e116f14b67829330f3"
         }
       }
     }

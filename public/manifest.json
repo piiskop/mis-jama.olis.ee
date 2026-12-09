@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1757204,
-    "sha256": "889566ad0af82969718fff5b8579da68b13995151f537247215fd8c7f05f2492"
+    "bytes": 1757455,
+    "sha256": "06f68a717283e454c853ea81eb6057ec33d7219539f5f87bec29a1697a2fa6bc"
   },
   "days": [
     {
@@ -1149,6 +1149,19 @@
         "save-request.png": {
           "bytes": 215179,
           "sha256": "218984bd3d86ad88d7b2ec845ef85f5bc2d248b5090cb767670b027292d6efe8"
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "files": {
+        "brave-report.png": {
+          "bytes": 271902,
+          "sha256": "fbe6046c937bea5fe1b949cc76f476ee740f78982da0370605167172956ee59f"
+        },
+        "index.html": {
+          "bytes": 4909,
+          "sha256": "378f126dcc20436c1fefc923825a249f2895309b7bc88b0e99cf7cc6e32d1603"
         }
       }
     }

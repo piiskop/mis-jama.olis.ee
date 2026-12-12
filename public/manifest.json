@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1757455,
-    "sha256": "06f68a717283e454c853ea81eb6057ec33d7219539f5f87bec29a1697a2fa6bc"
+    "bytes": 1783278,
+    "sha256": "bd927cda2607a16af35931f9192d6ddd00a137fadafca58d8e12b137ffac7412"
   },
   "days": [
     {
@@ -1162,6 +1162,35 @@
         "index.html": {
           "bytes": 4909,
           "sha256": "378f126dcc20436c1fefc923825a249f2895309b7bc88b0e99cf7cc6e32d1603"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "files": {
+        "debitum-kiri.png": {
+          "bytes": 173060,
+          "sha256": "7a8f42563939e8920bbea03fc57b7f09c3fe7a5c91f8380e3f47ed2555100b2a"
+        },
+        "debitum-vastus.png": {
+          "bytes": 41006,
+          "sha256": "f8b35d899cf8d6b61b78a231a84fe4d31c157787c7f6bcb233e019aa2257a861"
+        },
+        "index.html": {
+          "bytes": 9623,
+          "sha256": "f0190920765b72d69696a35831b1c173c4190f8de0ef586317001e3d0caf7db6"
+        },
+        "nas.png": {
+          "bytes": 107905,
+          "sha256": "ad2347208c000d15fafe3ae0d3453f03010f229b093e5f8309dcadcae0a27cc7"
+        },
+        "tarne.png": {
+          "bytes": 130673,
+          "sha256": "ac0a7735a814de5817d9f010bae8c39c4b488ffa711f00ba050e93de401f2a81"
+        },
+        "whatly.png": {
+          "bytes": 5735,
+          "sha256": "02993bd2d9d4295fe2d4e21799dd3ef3671d33161489af13bc5414c3ac2a36e8"
         }
       }
     }

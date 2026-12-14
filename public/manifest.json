@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1783547,
-    "sha256": "65ecff7d692ee467228fb7a8deb6fc9a81fbaf9953c821e96ca212ebd5ee5c37"
+    "bytes": 1783809,
+    "sha256": "9eb9e8bf75dc6cbfeb564e1d283b8f19c095b212e204e0a2f66ef5f89c043c6c"
   },
   "days": [
     {
@@ -1220,6 +1220,27 @@
         "whatly.png": {
           "bytes": 60578,
           "sha256": "990e459a70f754fafe30dde7b08436c08f8e34096dbeb7aeff9a66a2caece5cb"
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "files": {
+        "arve.png": {
+          "bytes": 115992,
+          "sha256": "439c8e1acd14b9388deb66e405b67fbc2aacbfc57a171358f6dd29d129276966"
+        },
+        "index.html": {
+          "bytes": 7231,
+          "sha256": "2c790ebcd537c8d12816088f47ef2f7611da44c0ea8414e8ad6a82da363ff6a0"
+        },
+        "loendur.png": {
+          "bytes": 33954,
+          "sha256": "64aa05df060acff814b0f0a03ebfd8a43528a7f4afbe11c2ab353cbde4c9aa21"
+        },
+        "sftp.png": {
+          "bytes": 77253,
+          "sha256": "2843ae0a42b5cc75998d3c1fdfc8a1b53afc0487971923bf0e0ead7da5e3ea19"
         }
       }
     }

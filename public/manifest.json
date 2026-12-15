@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1783809,
-    "sha256": "9eb9e8bf75dc6cbfeb564e1d283b8f19c095b212e204e0a2f66ef5f89c043c6c"
+    "bytes": 1784076,
+    "sha256": "232dbd067d87add641b186c0406de6649a4b4beec1c548126000e2c24355304e"
   },
   "days": [
     {
@@ -1241,6 +1241,39 @@
         "sftp.png": {
           "bytes": 77253,
           "sha256": "2843ae0a42b5cc75998d3c1fdfc8a1b53afc0487971923bf0e0ead7da5e3ea19"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "files": {
+        "arved.png": {
+          "bytes": 38055,
+          "sha256": "4841a61a48e41dbf8023666d9644761360344d406a35bcb58464735bbd0b1816"
+        },
+        "brave.png": {
+          "bytes": 13839,
+          "sha256": "4079c89627f8bacf0a9c6dbc7d6e9feea3971e798d0039127c9e18bf5d7c1d90"
+        },
+        "edge.png": {
+          "bytes": 22323,
+          "sha256": "0c5b5e02e193fb071e54a4f013c8d8b01b19ac2e0a91e56b6936a15a509c3e1e"
+        },
+        "index.html": {
+          "bytes": 11347,
+          "sha256": "e87a79b1ba2030862d2d4560430d9e6a4c0a4b5b325345a85ccbfa380a97205d"
+        },
+        "office.png": {
+          "bytes": 79209,
+          "sha256": "af48aba165c4aef3666f38a76a3039d8c01708578d40e8eb75eb39e4085ea37f"
+        },
+        "telia.png": {
+          "bytes": 30161,
+          "sha256": "bb207f14b61b788fbb526402b45d9e92918bd6f558fedea66c2b36830f22e6fb"
+        },
+        "thunderbird.png": {
+          "bytes": 8353,
+          "sha256": "2a811c17be7e8f6b824198bb45f84555e024c777a028d0d607d11ebed67c7917"
         }
       }
     }

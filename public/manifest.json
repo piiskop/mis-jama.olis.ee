@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1784616,
-    "sha256": "5309f3111c40398d0235b2ec20bb4c49f8c42dfe8c518f61f4b2f3c334f06d5f"
+    "bytes": 1785428,
+    "sha256": "336dec5a3caeb390bf4c27649993ff476fd4edc583ab62e0397b12c43a494ff5"
   },
   "days": [
     {
@@ -907,6 +907,19 @@
       }
     },
     {
+      "date": "2026-11-27",
+      "files": {
+        "index.html": {
+          "bytes": 3762,
+          "sha256": "fb82a3119ce43a3b2aad0fa3621146dd1350eb9317bf406113d67da9e6ac82ea"
+        },
+        "kusimus.png": {
+          "bytes": 18030,
+          "sha256": "6083a62b25f919dbeed5744b30ef8b2ec653d93363283a5477c3b138b427482c"
+        }
+      }
+    },
+    {
       "date": "2026-11-28",
       "files": {
         "brave-report.png": {
@@ -1195,6 +1208,19 @@
       }
     },
     {
+      "date": "2026-12-11",
+      "files": {
+        "aatrium.jpg": {
+          "bytes": 466761,
+          "sha256": "037dbcbcfbb5e88eca507f2a071dc35cfc1baa53663f2053a3b34b692cc66694"
+        },
+        "index.html": {
+          "bytes": 3953,
+          "sha256": "79b69f85fb5ed1fffb72315307203ad13f88a2bf89377191424a268f3524997a"
+        }
+      }
+    },
+    {
       "date": "2026-12-12",
       "files": {
         "arved.png": {
@@ -1336,6 +1362,19 @@
         "tund.png": {
           "bytes": 13780,
           "sha256": "6346519d85c188fe9df928161e1e0ddc5c7da3152a42367d36432c143c71687d"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "files": {
+        "index.html": {
+          "bytes": 5346,
+          "sha256": "2e9c2ce86aa6907c48140b41ad1206613acb8d6bc4416dd8f501cb18a4f16110"
+        },
+        "outlook-menu.png": {
+          "bytes": 21279,
+          "sha256": "80350b39ddf6824c7248be7843c5de3d0e3555942019afc4d5b757d9bd40704c"
         }
       }
     }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1785704,
-    "sha256": "913d99345a59b14b98f4acb63c1549dd1ce1af1ca9e774d76e294ac7f34b1535"
+    "bytes": 1785977,
+    "sha256": "03e818fcb8dc2ce7a9832c62cbd52ee1fc9822b990d6dc3f2cd9277317a3ee24"
   },
   "days": [
     {
@@ -1400,6 +1400,39 @@
         "telia-kinnitus.png": {
           "bytes": 65617,
           "sha256": "80025e73496c473daca57cb3cc9351944add16fd268457e974caf39684b784e9"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "files": {
+        "explorer-tagasiside.png": {
+          "bytes": 111101,
+          "sha256": "ff379293915c2c2269b104aa0d3f8d2484e1e0ac36656d77471c6848aca8cd2c"
+        },
+        "haaljuurdepaas.png": {
+          "bytes": 32019,
+          "sha256": "238d6c8cd7d2e82bdb0662c85114bfe5a5be0e9381a1d32866b8fedfcca6713a"
+        },
+        "html-avaja.png": {
+          "bytes": 74013,
+          "sha256": "db46fcb09d65ba414285a765656451c38e9982790033c6d6d63f306e170adc68"
+        },
+        "html-ja-zip.png": {
+          "bytes": 42992,
+          "sha256": "4232cacbc8bd2590a342316632bbf3655c5afe38605a36264deddae75d629211"
+        },
+        "index.html": {
+          "bytes": 10028,
+          "sha256": "7b291b797d94e6373a7cea88f03202cdcbfe132c585185f483ecd7f8db9d4f4a"
+        },
+        "pordi-viga.png": {
+          "bytes": 131315,
+          "sha256": "97e5cb469f1b8cf8b8b93e41dcc2be8b1f4377f01bfa1e967c9468e2c28f9b87"
+        },
+        "tagasiside-edastatud.png": {
+          "bytes": 19118,
+          "sha256": "21db79b88e6a95ea88a673375ad906938dcf10774f3e231d9b5d57752be9d394"
         }
       }
     }

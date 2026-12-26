@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1785977,
-    "sha256": "03e818fcb8dc2ce7a9832c62cbd52ee1fc9822b990d6dc3f2cd9277317a3ee24"
+    "bytes": 1786255,
+    "sha256": "c245419e2492ecd2ba8345c76238c64c35d539993fc93f68d6810a4e73f83a6c"
   },
   "days": [
     {
@@ -1433,6 +1433,39 @@
         "tagasiside-edastatud.png": {
           "bytes": 19118,
           "sha256": "21db79b88e6a95ea88a673375ad906938dcf10774f3e231d9b5d57752be9d394"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "files": {
+        "gpx-asukoht.png": {
+          "bytes": 103492,
+          "sha256": "524983ef18cf8ac7fef8c472ae21595d799360d5cce7d46ccf0a6214950dc285"
+        },
+        "hankekutse.png": {
+          "bytes": 43855,
+          "sha256": "0f73dace8e63a1cbc82997e9bcad6a9503ef953c306624a45542f18265a443b0"
+        },
+        "helinait.png": {
+          "bytes": 65775,
+          "sha256": "8ab3b8ac9ba7ad54d67d46395dac2af62ec26e4a0c8c98576fbcaf0c304ad4ed"
+        },
+        "index.html": {
+          "bytes": 8218,
+          "sha256": "98d49985fdebde6f3d0fbca06753c4e329fd370f4beecaa04b4ffcc429d2728a"
+        },
+        "konto-vastus.png": {
+          "bytes": 40479,
+          "sha256": "d02124b0d0a423bd4f36a147aba9a3ebdcd8f68a0a6e27b6dab0f2c29e4d4a68"
+        },
+        "lei-kusimus.png": {
+          "bytes": 34796,
+          "sha256": "4ef1862c65f091bff5a9a71c77a1fc0ccd72d3568bf21409663aec513b9a54a4"
+        },
+        "valjundi-filtrid.png": {
+          "bytes": 14465,
+          "sha256": "0191f27895de90dac93ac07768283595a2abfdd8661ce8e8282823186760b5db"
         }
       }
     }

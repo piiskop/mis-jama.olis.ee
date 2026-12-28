@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1795582,
-    "sha256": "1e1be05832b7e401e32f5e6729206b4bba5e44320b512a9a0950c142b1815908"
+    "bytes": 1795883,
+    "sha256": "565667aae995a82fafbdc70145774bd625593695423799b8d007c17630444aee"
   },
   "days": [
     {
@@ -1593,6 +1593,55 @@
         "whatly.jpg": {
           "bytes": 62392,
           "sha256": "7d5af3a89fd4be88cfc8bfeade112b8b6cabca0b5a5c83710a94b30d9775c297"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "files": {
+        "atribuudid.jpg": {
+          "bytes": 46210,
+          "sha256": "c1dcdd812df865ed58513c09241743548c31cd9bea838b33bdb76b3cd7630ade"
+        },
+        "f5-jarel.jpg": {
+          "bytes": 3167,
+          "sha256": "7dc8a413d9d29ac9f7c7aa4b3567bf43dddd733c2759b203982182ff6a0220a6"
+        },
+        "haaljuhtimine.jpg": {
+          "bytes": 106840,
+          "sha256": "ab133d4e7c6ee5b9bb0381a96f2b749497756e095e6bcfdaba122df8694c1b55"
+        },
+        "keelepakett.jpg": {
+          "bytes": 26935,
+          "sha256": "ead63e99f8d2246ec4cfecf5cfdd3bab713c22aa485cbd538442e95ffcc349bd"
+        },
+        "lahtekaust.jpg": {
+          "bytes": 8003,
+          "sha256": "b4bb2c16720b6ed79f501d611f144376cf34186a12c5b5a765a91825f3ebb946"
+        },
+        "riigiloiv.jpg": {
+          "bytes": 21781,
+          "sha256": "1f2331d700e323c5877fb94f38d5f4599114d125c24c099f749b653dce8146fb"
+        },
+        "ruumipilt.jpg": {
+          "bytes": 469341,
+          "sha256": "4b50d1d7f2c5c65ac572bfdb248a2b2501af559369b7d8f5bada1420b749f4cb"
+        },
+        "sihtkaust.jpg": {
+          "bytes": 7685,
+          "sha256": "5c5e11f983244aa912d88a8712574609f6ebb4c9550c3442160e1a9b103f0f31"
+        },
+        "sisukord.jpg": {
+          "bytes": 28037,
+          "sha256": "aaafceae1eb8fc90d2c749619c85c7405fdf47d5f8343258e017dd18f09ddf53"
+        },
+        "whatsapp-hinnang.jpg": {
+          "bytes": 17449,
+          "sha256": "d93f2d79f28d783f3c0e1ba5b81cd294a113948a2db15da58fa2ba664219a3a6"
+        },
+        "index.html": {
+          "bytes": 14752,
+          "sha256": "d6fb1f8b54ffc8eaa02564d866fb2d1ff62d4e8790510d9ac61fac56842d9baa"
         }
       }
     }

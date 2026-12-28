@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1795883,
-    "sha256": "565667aae995a82fafbdc70145774bd625593695423799b8d007c17630444aee"
+    "bytes": 1796134,
+    "sha256": "b4cc121ce2da88b89c70b4525861f16f5ea5d215c8060d43611ee26808ed3a61"
   },
   "days": [
     {
@@ -772,6 +772,19 @@
         "whatly-empty.png": {
           "bytes": 40868,
           "sha256": "5c968587ccb63cba673cee5d1b6e9a77780601ffc6bb4c12bf807898e769425b"
+        }
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "files": {
+        "openai-sulgemishoiatus.jpg": {
+          "bytes": 68323,
+          "sha256": "02be08100c42e05523c11917aa7b0517f0f34ff38fbfb704b14de0849a163179"
+        },
+        "index.html": {
+          "bytes": 4106,
+          "sha256": "c85b33807dbb5906e4e27f537a63411b24e7ecb1b4a6316a75810fb636022eb8"
         }
       }
     },

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1796134,
-    "sha256": "b4cc121ce2da88b89c70b4525861f16f5ea5d215c8060d43611ee26808ed3a61"
+    "bytes": 1796447,
+    "sha256": "c6c636c0d98183d9032b9a19ca4a6132a7581bc2e4d472119d17fbaa474586fc"
   },
   "days": [
     {
@@ -1655,6 +1655,83 @@
         "index.html": {
           "bytes": 14752,
           "sha256": "d6fb1f8b54ffc8eaa02564d866fb2d1ff62d4e8790510d9ac61fac56842d9baa"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "files": {
+        "algne-link.jpg": {
+          "bytes": 52418,
+          "sha256": "3cecf8efd6c1bc84b907fa904513ce3cd46806913216dc81c37ce9b69fd75bd9"
+        },
+        "explorer-otsing.jpg": {
+          "bytes": 46269,
+          "sha256": "d5c29d001cab314f30fa2d0519aa5131483542bd341b833cf03229bccdc62d7a"
+        },
+        "failivalik.jpg": {
+          "bytes": 12805,
+          "sha256": "8dd4d3df3ecf7d65cec1ee5363d7779598b64a8c7dfd6ad5a51e40d0f5e6081b"
+        },
+        "help.jpg": {
+          "bytes": 5856,
+          "sha256": "8e07937fb23962fec1cc25ca84ad899de4e7b57cb2e34be8769992b530391ce1"
+        },
+        "kirjutustest.jpg": {
+          "bytes": 14715,
+          "sha256": "d316caca429cc6a28a34323136451f58c2c954964225caaa83e1fbcac9dd2a53"
+        },
+        "kontrollsumma.jpg": {
+          "bytes": 42946,
+          "sha256": "c1934d1339faeba97bb262bc555de33f75ef6484c852d404196093cc950a8db1"
+        },
+        "opituba.jpg": {
+          "bytes": 46936,
+          "sha256": "c920f119197a61205de41536044a60d8097e894248ceaf8fce2eed57a154b268"
+        },
+        "pargijooksud.jpg": {
+          "bytes": 104107,
+          "sha256": "a93510fa336a890853cdf8c32b106b4d0e3bc394f218a0e2dcdb48276cb3dc13"
+        },
+        "powershell-kleepimine.jpg": {
+          "bytes": 23313,
+          "sha256": "2746dba89ac2f8c2b7d4cec5ad68e61ca86f4c166cfc3dbfc077732ed70a7f44"
+        },
+        "shotcut-pdf.jpg": {
+          "bytes": 77707,
+          "sha256": "5d2fc0bc57c6f2c80a33bb812b93c810a36a17496c4b8f404f60d09481eb2224"
+        },
+        "skannimine.jpg": {
+          "bytes": 43435,
+          "sha256": "f8b10adc3f75c423aa22f71a19358724c15a31908919f9246a5b7ed1a9365041"
+        },
+        "sonaveeb.jpg": {
+          "bytes": 61427,
+          "sha256": "5360fe6c5edfecd57feaa21702b2f8a57c2af3cef4849691d2d758bd3c0dee2c"
+        },
+        "teisaldus.jpg": {
+          "bytes": 26537,
+          "sha256": "35ea27f6256631dbb34cc2b604f82e6fe648d23255a289c7ea300fd15e26d5a4"
+        },
+        "tondiraba.jpg": {
+          "bytes": 115889,
+          "sha256": "79772a4bb43e41a626a0973caac406370c897139935929f1d8354a699723dd66"
+        },
+        "vanalinn-kordus.jpg": {
+          "bytes": 70064,
+          "sha256": "7c98393ead161c13e4840fce68eeec62bfe2c0784f7f551f5d167925948e9c5a"
+        },
+        "vorgutorge.jpg": {
+          "bytes": 27754,
+          "sha256": "84afc952f5105311fa0e9a3739d1e63516b8f0c48fd649c4665c6987411a3f80"
+        },
+        "wallet.jpg": {
+          "bytes": 24353,
+          "sha256": "0355e2a2563b1444a5465f920519f048aac38f883a2c1124d97e060cd12064e3"
+        },
+        "index.html": {
+          "bytes": 24533,
+          "sha256": "01615a4a455e6aee12182a0517a9a073a429141f261b8d94131994970dec8136"
         }
       }
     }

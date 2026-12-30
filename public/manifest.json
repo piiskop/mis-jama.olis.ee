@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1796447,
-    "sha256": "c6c636c0d98183d9032b9a19ca4a6132a7581bc2e4d472119d17fbaa474586fc"
+    "bytes": 1796753,
+    "sha256": "dd5ff546154b9364c91cd56278a566e54a75944143741468dee76c72812f3e7e"
   },
   "days": [
     {
@@ -1732,6 +1732,83 @@
         "index.html": {
           "bytes": 24533,
           "sha256": "01615a4a455e6aee12182a0517a9a073a429141f261b8d94131994970dec8136"
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "files": {
+        "brave-font.jpg": {
+          "bytes": 37117,
+          "sha256": "5559db9128942dec441a5778ed8b5838d3acb2687b95075f6efbf46ffd66bb99"
+        },
+        "kala.jpg": {
+          "bytes": 266908,
+          "sha256": "4c73a26717c586257b8af95ccbf42a02c5516a2a17a15f57eafcaef292c462a3"
+        },
+        "kopeeri-kaart.jpg": {
+          "bytes": 177184,
+          "sha256": "1c9bbd5a5341d6eb0e69acc79f1aa591f17427f5b9d47bf8e8b9417647877488"
+        },
+        "liigne-number.jpg": {
+          "bytes": 217063,
+          "sha256": "6e0dae927fa5df21c1d99ae053e873d6e980c4fde764337f4c4e38eeee654688"
+        },
+        "must-taust.jpg": {
+          "bytes": 328887,
+          "sha256": "e3816ee4b2e38f36ce15c946db65ffd05266cc55227228532446018fa5f7efe5"
+        },
+        "numbripaneel.jpg": {
+          "bytes": 140095,
+          "sha256": "29c0a0da37a7c682e32e1e2e742d45ad70936f5f61c29270da892ceb1ace2cf5"
+        },
+        "opituba.jpg": {
+          "bytes": 96013,
+          "sha256": "dd288ad51488d022a510dab6e44b0a4b6539f5eed358bbb1ac3515d4ccfac930"
+        },
+        "proksi-enne.jpg": {
+          "bytes": 144322,
+          "sha256": "f9b8604e41473de1625092ca02f73224fb21641c9316a3c0cbd1747a11345232"
+        },
+        "proksi-parast.jpg": {
+          "bytes": 248047,
+          "sha256": "e0fad9a625d80e54ed0526523bde9169c8312481395a5c018d8c6c78867ffa13"
+        },
+        "raja-tuhik.jpg": {
+          "bytes": 63807,
+          "sha256": "cef3d017d4038b0dc1456b06ac6e9c086055e391484ae23891e0891775561d3f"
+        },
+        "taastamine.jpg": {
+          "bytes": 9081,
+          "sha256": "614dd3a5fc524203a1071c109da27b19df87cb00efa732835876b134164baba8"
+        },
+        "tab-toimib.jpg": {
+          "bytes": 250839,
+          "sha256": "862a89066f92a1dbdd65885207a1a931b50eecf505b3f6cc64c5e5422706928d"
+        },
+        "taimer-null.jpg": {
+          "bytes": 329359,
+          "sha256": "154bfda84df2084cc1fe8db2a16392ecd18b7c5c8dc5324f5c447d2334489712"
+        },
+        "taimer.jpg": {
+          "bytes": 223920,
+          "sha256": "3427b1eeb34c88972f961d5a985f388556f9cb547d953d5a6747ed9a8bed685d"
+        },
+        "tiff.jpg": {
+          "bytes": 263318,
+          "sha256": "4694c11e35190fbcb4b45d7f83635985994bdb23b9dba3817b44b1182dfab241"
+        },
+        "valge-kaart.jpg": {
+          "bytes": 106114,
+          "sha256": "eb4e604f444a12db6e5741e39d260a413114220bec85291a167e70b2f0cfdd34"
+        },
+        "vana-versioon.jpg": {
+          "bytes": 36254,
+          "sha256": "9d3f9277789e19a30de6829ff27400e973f4a67fada860cac3c864e2534d2a20"
+        },
+        "index.html": {
+          "bytes": 20178,
+          "sha256": "e9ba80713cc67f2241fcd89480b503889cfd8108ecd8c07fb146dc8c2dbdb8cb"
         }
       }
     }

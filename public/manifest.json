@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1796753,
-    "sha256": "dd5ff546154b9364c91cd56278a566e54a75944143741468dee76c72812f3e7e"
+    "bytes": 1797049,
+    "sha256": "8f859715c56fbd0989ab19a874da2f82d9d5596ecf2726e81b83e73b2e7faf4f"
   },
   "days": [
     {
@@ -1809,6 +1809,51 @@
         "index.html": {
           "bytes": 20178,
           "sha256": "e9ba80713cc67f2241fcd89480b503889cfd8108ecd8c07fb146dc8c2dbdb8cb"
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "files": {
+        "bini.jpg": {
+          "bytes": 225216,
+          "sha256": "e97c92934db65d8833c42d7523c121eb7a025de03b2af1df587260e9491c157a"
+        },
+        "digidoc.jpg": {
+          "bytes": 81271,
+          "sha256": "f9b9b4e5778ece7ea024856778d69714d9c79fc3a21f9daff3d657fb6286e65a"
+        },
+        "filter.jpg": {
+          "bytes": 81034,
+          "sha256": "f2f33900c42d499ea8c21d8056fb52966a013166401cda5b7019c61f6c453cd1"
+        },
+        "maandus-pistik.jpg": {
+          "bytes": 45376,
+          "sha256": "658999b85bfef1b57ad5f29c7a854135d3bd1e412b6c8f5ba14654027c501820"
+        },
+        "maandus-trukk.jpg": {
+          "bytes": 74974,
+          "sha256": "0f21bfd286358a1361e1daa0fb4ee61a1c63e244ddc498ccc13dbdc77d340706"
+        },
+        "muujavastus.jpg": {
+          "bytes": 53417,
+          "sha256": "e8c5ba4aaf1b61a1a21d0cab7a22de74c747b78a990cfa233fe8cd2b1aa3f6d6"
+        },
+        "opituba.jpg": {
+          "bytes": 29040,
+          "sha256": "9ba45fa984f86fd7e58bca4a03c3aeeb1cbd120a71f315672d48d91aa9feea55"
+        },
+        "puhali.jpg": {
+          "bytes": 78955,
+          "sha256": "18c3e5de64b814967508c7512483455744b5861591dbf9ec7041e196c9553701"
+        },
+        "roboti-pindala.jpg": {
+          "bytes": 51361,
+          "sha256": "003f2ef15bc6df8174d248d75e96f143de658c964cda046e965ecf30bf128844"
+        },
+        "index.html": {
+          "bytes": 14767,
+          "sha256": "a94b0f93bb1c5cbfe57bc2d0428f91aa3a111b605799ac9a62043a186ce6d057"
         }
       }
     }

@@ -37,3 +37,6 @@ Kasutaja nõue (28.10.2026): päevik peab aitama lugejal sama tõrget diagnoosid
 
 28.10.2026 kasutaja tellis olemasolevate lugude sisulise täiendamise korratavate lahendussammudega. See erand hõlmab 22.–27.10 kuut päevafaili; muudatused ja kontrollitud teabelüngad on STORY-DETAILS-AUDIT.md failis. Serveris rakendab need server/install-story-details.py (räsikontroll, varukoopia, ühine uuenduslukk ja vea korral taastamine). Päevade lõpuseisud ja pildid säilivad. Ära taasta vanu räsisid ega käsitle seda teadliku täpsustuse asemel uue päeva sündmusena.
 
+## Päeviku kuupäevasõnastus
+
+Kasutaja täpsustus 02.01.2027: kõik arhiivi päevakirjed nimetatakse aasta, kuu omastava käände ja kuu järjestikuse päeva sõnalise järgarvuga: „2027. jaanuari esimese päeva jamapäevik“, „2026. detsembri kolmekümne esimese päeva jamapäevik“. Arhiivi kaardil on see pealkiri, teemade kokkuvõte ja lugude arv jäävad alltekstiks. Kaardi kuupäevamärgis kasutab vormi „2027. JAANUAR“ ja päeva numbrit. Uue päeva lehe kuupäevarida kasutab samasugust sõnalist vormi ning teadetes kasuta sama kuupäevasõnastust; numbriline ISO aadress, datetime ja manifesti kuupäev ei muutu. Juba avaldatud päevakataloogid jäävad muutmata, et mitte rikkuda serveri hetktõmmiste räsikontrolli.

@@ -30,3 +30,7 @@ Kasutaja nõue (28.10.2026): päevik peab aitama lugejal sama tõrget diagnoosid
 - Lahendamata juhtumil loetle konkreetsed proovitud sammud ja igaühe tulemus ning seni teadmata asjaolu. Assistendi ettepanek on „soovitatud, katsetamata”, kuni kasutaja katse on kinnitatud.
 - Pilt täiendab samme, kuid ei asenda neid. Ära täida lugu üldiste ettevaatuslausete või assistendi töö aruandega.
 - Enne avaldamist loe iga lahendatud lugu lugejana: kas ta saab tekstis toodud eeldustel toimingu korrata ja tulemust kontrollida? Kui ei, täpsusta või nimeta tõendatud teabelünk.
+
+## Päeviku kuupäevasõnastus
+
+Kasutaja täpsustus 02.01.2027: kõik arhiivi päevakirjed nimetatakse aasta, kuu omastava käände ja kuu järjestikuse päeva sõnalise järgarvuga: „2027. jaanuari esimese päeva jamapäevik“, „2026. detsembri kolmekümne esimese päeva jamapäevik“. Arhiivi kaardil on see pealkiri, teemade kokkuvõte ja lugude arv jäävad alltekstiks. Kaardi kuupäevamärgis kasutab vormi „2027. JAANUAR“ ja päeva numbrit. Uue päeva lehe kuupäevarida kasutab samasugust sõnalist vormi ning teadetes kasuta sama kuupäevasõnastust; numbriline ISO aadress, datetime ja manifesti kuupäev ei muutu. Juba avaldatud päevakataloogid jäävad muutmata, et mitte rikkuda serveri hetktõmmiste räsikontrolli.

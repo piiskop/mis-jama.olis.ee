@@ -1,8 +1,8 @@
 {
   "version": 1,
   "index": {
-    "bytes": 1797347,
-    "sha256": "a833662ffe35cec1bb7a2fc71a1515c1cecba5ffcfcca68a94e2ab464dfde934"
+    "bytes": 1797627,
+    "sha256": "1356ac5ef53645d10d17bac8a50013765cdf2adbde45219375a06acb6223081c"
   },
   "days": [
     {
@@ -1907,6 +1907,67 @@
         "index.html": {
           "bytes": 23857,
           "sha256": "26117e06850c2d715633b947ac1db2e65fede48c4abc46e8c6b823c905c9d435"
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "files": {
+        "index.html": {
+          "bytes": 17773,
+          "sha256": "8bd80e8404715264c33640ce1f7cd2126af654f5e1abb1d379b00351b125b517"
+        },
+        "bc-astendaja.jpg": {
+          "bytes": 62325,
+          "sha256": "c0888be75cb639beecf2326119a1cf5a0101449da28f20861a52b42ca6fd2ba6"
+        },
+        "bc-funktsioonid.jpg": {
+          "bytes": 56223,
+          "sha256": "76afd16a52066b6da286ec45797ca85b231bcf633520fc2d755c81c417de59bc"
+        },
+        "dji-manused.jpg": {
+          "bytes": 15271,
+          "sha256": "c7a3b3e6563ed836cca9377a7fc8ed30767d321301e8b9576642643906fe94df"
+        },
+        "dji-vastus.jpg": {
+          "bytes": 50719,
+          "sha256": "18a008f365a07b8902223f133575772427aacbac7bbbce71d5a4108b47e698ff"
+        },
+        "integraal.jpg": {
+          "bytes": 6311,
+          "sha256": "67953cc0b5d30ec059ac42e98f60ab7e739b6c5fdb50772338d1cbb0901677c5"
+        },
+        "lm18.jpg": {
+          "bytes": 74449,
+          "sha256": "ea5d3623acfab1c2913d0ac2c7ea6f8c973a091c566f6432bf3b853dd717a0cc"
+        },
+        "pokaal-enne.jpg": {
+          "bytes": 137992,
+          "sha256": "a6846cae814ee23d1c089c09b6aadabd331a8c34cf4714e698c0cfb0864e3593"
+        },
+        "pokaal-marker.jpg": {
+          "bytes": 155702,
+          "sha256": "c28f8ab895904ebbe9395e40d8b67cbf05b6d85c7a9866307431008878b53f0e"
+        },
+        "pokaal-parast.jpg": {
+          "bytes": 169594,
+          "sha256": "2f6738d535b219b297e7b684b57b89299361459f717ad94fd58c19a0ecb60b15"
+        },
+        "pokaali-teine-osa.jpg": {
+          "bytes": 109687,
+          "sha256": "cceb454eef8f30e50447d33cec9d75de26e96cc8ac1ce7de0635c0c07516a9ad"
+        },
+        "protokollid.jpg": {
+          "bytes": 51291,
+          "sha256": "442da97a3a7d8b9647c5d940319cfa4cb8bf2f8f7e74ec3e2c966ddb82ba8024"
+        },
+        "xtorm-garantii.jpg": {
+          "bytes": 37928,
+          "sha256": "4ea5207b78f2c1f9755afbb27426e2d776a5c303008e162cab1ed43ebd2da02b"
+        },
+        "xtorm-reklamatsioon.jpg": {
+          "bytes": 115658,
+          "sha256": "b53ea40c6ed618beabb2458a574a6a041ff0859447dda9cab2bc01222484ad24"
         }
       }
     }
